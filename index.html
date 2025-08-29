@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Rooms Bot - Добавить бота</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1e1e2e 0%, #2d2d44 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        .background-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0.3;
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .logo {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(45deg, #5865F2, #EB459E);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .invite-card {
+            background: rgba(40, 40, 60, 0.8);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .invite-button {
+            display: inline-block;
+            background: linear-gradient(45deg, #5865F2, #EB459E);
+            color: white;
+            padding: 20px 40px;
+            font-size: 1.3rem;
+            text-decoration: none;
+            border-radius: 50px;
+            margin: 30px 0;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .invite-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(88, 101, 242, 0.4);
+        }
+
+        .features {
+            background: rgba(40, 40, 60, 0.8);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .feature-list {
+            list-style: none;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-item:hover {
+            transform: translateX(5px);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            margin-right: 20px;
+            min-width: 50px;
+            text-align: center;
+        }
+
+        .feature-text {
+            flex: 1;
+        }
+
+        .feature-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #5865F2;
+        }
+
+        .instructions {
+            grid-column: 1 / -1;
+            background: rgba(40, 40, 60, 0.8);
+            padding: 40px;
+            border-radius: 20px;
+            margin-top: 40px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .step {
+            text-align: center;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+        }
+
+        .step-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #EB459E;
+            margin-bottom: 15px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .logo {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ЗДЕСЬ ЗАМЕНИТЕ ССЫЛКУ НА ВАШУ КАРТИНКУ ФОНА -->
+    <div class="background-overlay" style="background-image: url('https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=2000')"></div>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">🎧</div>
+            <h1>Private Rooms Bot</h1>
+            <p class="subtitle">Создавайте и управляйте приватными голосовыми комнатами на вашем сервере Discord</p>
+        </div>
+
+        <div class="content">
+            <div class="invite-card">
+                <h2>📥 Добавьте бота на сервер!</h2>
+                <p>Нажмите на кнопку ниже чтобы начать использование</p>
+                
+                <!-- ЗДЕСЬ ЗАМЕНИТЕ НА ВАШУ ССЫЛКУ ДЛЯ ПРИГЛАШЕНИЯ -->
+                <a href="https://discord.com/api/oauth2/authorize?client_id=ВАШ_ID_БОТА&permissions=274877906943&scope=bot%20applications.commands" 
+                   class="invite-button">
+                   🚀 Добавить бота
+                </a>
+                
+                <p>Бесплатно • Без ограничений • 24/7 онлайн</p>
+            </div>
+
+            <div class="features">
+                <h2>✨ Возможности бота</h2>
+				
+                <ul class="feature-list">
+                    <li class="feature-item">
+                        <span class="feature-icon">🔒</span>
+                        <div class="feature-text">
+                            <div class="feature-title">Приватные комнаты</div>
+                            <div>Автоматическое создание личных голосовых каналов</div>
+                        </div>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">🚀</span>
+                        <div class="feature-text">
+                            <div class="feature-title">Управление кнопками</div>
+                            <div>Интуитивное управление через панель кнопок</div>
+                        </div>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">✨</span>
+                        <div class="feature-text">
+                            <div class="feature-title">Приглашение друзей</div>
+                            <div>Приглашайте участников в свои комнаты</div>
+                        </div>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">⚙️</span>
+                        <div class="feature-text">
+                            <div class="feature-title">Настройка прав</div>
+                            <div>Гибкая настройка прав доступа к комнатам</div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <h2>📋 Как начать использовать?</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Добавьте бота</h3>
+                    <p>Нажмите на кнопку "Добавить бота" и выберите сервер</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Настройте систему</h3>
+                    <p>Используйте команду /setup_private_rooms</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Создайте комнату</h3>
+                    <p>Зайдите в канал "Создать комнату"</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Наслаждайтесь!</h3>
+                    <p>Управляйте комнатой через панель кнопок</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 Private Rooms Bot • Сделано с ❤️ для сообщества Discord</p>
+        </div>
+    </div>
+
+    <script>
+        // Простой скрипт для анимаций
+        document.addEventListener('DOMContentLoaded', function() {
+            // Анимация появления элементов
+            const elements = document.querySelectorAll('.feature-item, .step');
+            elements.forEach((element, index) => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    element.style.transition = 'all 0.6s ease';
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+
+            // Параллакс эффект для фона
+            document.addEventListener('mousemove', function(e) {
+                const moveX = (e.clientX - window.innerWidth / 2) * 0.01;
+                const moveY = (e.clientY - window.innerHeight / 2) * 0.01;
+                document.querySelector('.background-overlay').style.transform = 
+                    `translate(${moveX}px, ${moveY}px) scale(1.1)`;
+            });
+        });
+    </script>
+</body>
+</html>
